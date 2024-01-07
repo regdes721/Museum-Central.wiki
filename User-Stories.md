@@ -91,7 +91,7 @@
 * As a logged in user and as a visitor, I expect to see:
   * the website's list of available products sorted by category on the pages that the menu drop down button on the left-hand side has links to
   * the website's best sellers previewed on the landing page, with a Best Sellers Button below that navigates to a more detailed link
-  * the website's best sellers page, with links that navigate to a more detailed page about each product
+  * the website's best sellers page (`/best-sellers`), with links that navigate to a more detailed page about each product
   * a museum's best sellers previewed on the museum details page (`/museums/:museumid`), with a Best Sellers Button below that navigates to a more detailed link
   * a museum's list of products (`/museums/:museumid/products`), with links that navigate to a more detailed page about each product
   * a product details list (`/museums/:museumid/products/:prodcutid`)
