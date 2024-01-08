@@ -94,7 +94,7 @@
   * the website's best sellers page (`/best-sellers`), with links that navigate to a more detailed page about each product
   * a museum's best sellers previewed on the museum details page (`/museums/:museumid`), with a Best Sellers Button below that navigates to a more detailed link
   * a museum's list of products (`/museums/:museumid/products`), with links that navigate to a more detailed page about each product
-  * a product details list (`/museums/:museumid/products/:productid`)
+  * a product details list (`products/:productid/details`)
 
 ### Create Products
 
