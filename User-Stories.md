@@ -147,8 +147,8 @@
 * If I press the Next Step button: 
   * I will be taken to a Payment page ('/order/summary) that displays a list of all products added to the cart (including the product name, quantity, price) and a form to enter payment information (card number, expiration month, expiration year, and security code)
 
-## Create Carts
+### Create Carts
 
-## Update Carts
+### Update Carts
 
-## Delete Carts
+### Delete Carts
