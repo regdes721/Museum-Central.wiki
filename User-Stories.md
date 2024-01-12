@@ -131,3 +131,24 @@
       * So that I can seamlessly access the site's functionality
     * I would like the modal to close when selecting No on the delete confirmation modal
       * So that I can seamlessly access the site's functionality
+
+## Carts
+
+### View Carts
+
+* As a logged in user and as a visitor, I want to be able to view my cart
+* When I'm on the /cart page or after clicking the Cart button located on the bottom-right corner of the Nav bar (next to the “+” button):
+  * I can view a list of all products added to the cart (including the product name, preview image, quantity, price), a drop down menu to update the quantity of each product, a Delete button next to each item, a sum total of all the cart's products, and an Order button
+    * So that I can easily manage the total expenses of the cart and update/remove products in my cart
+* If I am not logged in when I press the Order button:
+  * I will be navigated to a login page, where I can either log in, create an account, or order without creating an account by filling out a form requesting details necessary for the order delivery
+* If I am logged in or if I have filled out a form requesting details necessary for the order delivery:
+  * I will be taken to the Delivery Method page ('/order/delivery') that displays a list of all products added to the cart (including the product name, preview image, quantity, price), an option to change the delivery address, an option to modify my order, and a next step button
+* If I press the Next Step button: 
+  * I will be taken to a Payment page ('/order/summary) that displays a list of all products added to the cart (including the product name, quantity, price) and a form to enter payment information (card number, expiration month, expiration year, and security code)
+
+## Create Carts
+
+## Update Carts
+
+## Delete Carts
