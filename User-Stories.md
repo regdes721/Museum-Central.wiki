@@ -136,19 +136,34 @@
 
 ### View Carts
 
-* As a logged in user and as a visitor, I want to be able to view my cart
+* As a logged in user, I want to be able to view my cart
 * When I'm on the /cart page or after clicking the Cart button located on the bottom-right corner of the Nav bar (next to the “+” button):
   * I can view a list of all products added to the cart (including the product name, preview image, quantity, price), a drop down menu to update the quantity of each product, a Delete button next to each item, a sum total of all the cart's products, and an Order button
-    * So that I can easily manage the total expenses of the cart and update/remove products in my cart
-* If I am not logged in when I press the Order button:
-  * I will be navigated to a login page, where I can either log in, create an account, or order without creating an account by filling out a form requesting details necessary for the order delivery
-* If I am logged in or if I have filled out a form requesting details necessary for the order delivery:
-  * I will be taken to the Delivery Method page ('/order/delivery') that displays a list of all products added to the cart (including the product name, preview image, quantity, price), an option to change the delivery address, an option to modify my order, and a next step button
-* If I press the Next Step button: 
-  * I will be taken to a Payment page ('/order/summary) that displays a list of all products added to the cart (including the product name, quantity, price) and a form to enter payment information (card number, expiration month, expiration year, and security code)
+    * So that I can easily manage the total expenses of the cart 
 
 ### Create Carts
 
+* As a logged in user, I want to be able to create my cart
+* When I'm on the product details page of a product I would like to purchase:
+  * I can press the Add Cart Button to create a new cart (if a cart has not already been created) and add that item to the cart (as a quantity of 1)
+    * So that I can checkout from the cart once I am finished shopping
+
 ### Update Carts
 
+* As a logged in user, I want to be able to update my cart
+* When I'm on the /cart page or after clicking the Cart button located on the bottom-right corner of the Nav bar (next to the “+” button):
+  * I can use a drop down menu to update the quantity of each product in my cart and a Delete button next to each item to delete items from my cart
+    * So that I can easily manage the total expenses of the cart and update/remove products in my cart
+
 ### Delete Carts
+
+* As a logged in user, I want to be able to delete my cart
+* When I'm on the /cart page or after clicking the Cart button located on the bottom-right corner of the Nav bar (next to the “+” button):
+  * I can delete the cart by pressing the Delete button next to each item
+    * So that I can easily manage the total expenses of the cart and remove products in my cart
+  * I can press the Order button to complete a transaction using the content of this cart
+    * I will be taken to the Delivery Method page ('/order/delivery') that displays a list of all products added to the cart (including the product name, preview image, quantity, price), an option to change the delivery address, an option to modify my order, and a next step button
+    * If I press the Next Step button: 
+      * I will be taken to a Payment page ('/order/summary) that displays a list of all products added to the cart (including the product name, quantity, price) and a form to enter payment information (card number, expiration month, expiration year, and security code)
+      * If my payment information is approved/validated:
+        * A new order is created to store the content of the cart and the cart is deleted
