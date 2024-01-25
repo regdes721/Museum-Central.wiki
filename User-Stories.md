@@ -159,11 +159,4 @@
 
 * As a logged in user, I want to be able to delete my cart
 * When I'm on the /cart page or after clicking the Cart button located on the bottom-right corner of the Nav bar (next to the “+” button):
-  * I can delete the cart by pressing the Delete button next to each item
-    * So that I can easily manage the total expenses of the cart and remove products in my cart
-  * I can press the Order button to complete a transaction using the content of this cart
-    * I will be taken to the Delivery Method page ('/order/delivery') that displays a list of all products added to the cart (including the product name, preview image, quantity, price), an option to change the delivery address, an option to modify my order, and a next step button
-    * If I press the Next Step button: 
-      * I will be taken to a Payment page ('/order/summary) that displays a list of all products added to the cart (including the product name, quantity, price) and a form to enter payment information (card number, expiration month, expiration year, and security code)
-      * If my payment information is approved/validated:
-        * A new order is created to store the content of the cart and the cart is deleted
+  * I can delete the cart by pressing the Order button to complete a transaction using the content of this cart
