@@ -37,3 +37,5 @@ Signup Form Page
 Update Museum Page
 
 Update Product Page
+
+Wishlist Page
