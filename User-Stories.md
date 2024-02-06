@@ -151,7 +151,7 @@
 ### Update Carts
 
 * As a logged in user, I want to be able to update my cart
-* When I'm on the /cart page or after clicking the Cart button located on the bottom-right corner of the Nav bar (next to the “+” button):
+* When I'm on the /cart page or after clicking the Cart button located on the bottom-right corner of the Nav bar (next to the “♥️” button):
   * I can use a drop down menu to update the quantity of each product in my cart and a Delete button next to each item to delete items from my cart
     * So that I can easily manage the total expenses of the cart and update/remove products in my cart
 
@@ -160,3 +160,26 @@
 * As a logged in user, I want to be able to delete my cart
 * When I'm on the /cart page or after clicking the Cart button located on the bottom-right corner of the Nav bar (next to the “+” button):
   * I can delete the cart by pressing the Order button to complete a transaction using the content of this cart
+
+## Wishlists
+
+### View Wishlists
+
+* As a logged in user, I want to be able to view my wishlist
+* When I'm on the /wishlist page or after clicking the Wishlist (♥️) button located on the bottom-right corner of the Nav bar (next to the “+” button):
+  * I can view a list of all products added to the wishlist (including the product name, preview image, price), a Delete button next to each item, and an Add to Cart button
+    * So that I can create personalized collections of products I want to buy and save them in my user account for future reference
+
+### Create Wishlists
+
+* As a logged in user, I want to be able to create my wishlist
+* When I'm on the product details page of a product I would like to purchase:
+  * I can press the Add to Wishlist (♥️) Button to create a new wishlist (if a wishlist has not already been created) and add that item to the cart 
+    * So that I can create personalized collections of products I want to buy and save them in my user account for future reference
+
+### Update Wishlist
+
+* As a logged in user, I want to be able to update my wishlist
+* When I'm on the /wishlist page or after clicking the Wishlist (♥️) button located on the bottom-right corner of the Nav bar (next to the “+” button):
+  * I can use a Delete button next to each item to delete items from my cart
+    * So that I can easily update/remove products in my wishlist
